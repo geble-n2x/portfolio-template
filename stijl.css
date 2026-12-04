@@ -1,0 +1,74 @@
+body {
+    background-color: #f3f4f6;
+    color: #1f2937;
+}
+
+header {
+    background-color: #ffffff;
+    text-align: center;
+}
+
+header h1 {
+    color: #1e3a8a;
+}
+
+nav li a {
+    color: #1e3a8a;
+}
+
+nav li.current a {
+    background-color: #1e3a8a;
+    color: #ffffff;
+}
+
+main {
+    width: 90%;
+    max-width: 900px;
+}
+
+.card {
+    background-color: #ffffff;
+}
+
+.card h2 {
+    color: #1e3a8a;
+}
+
+.card p {
+    color: #4b5563;
+}
+
+.center-box {
+    text-align: center;
+}
+
+.profile-img {
+    width: 180px;
+    height: 180px;
+}
+
+.project-img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+}
+
+.skills-list li {
+    background-color: #1e3a8a;
+    color: #ffffff;
+}
+
+.btn {
+    background-color: #3b82f6;
+    color: #ffffff;
+}
+
+footer {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    text-align: center;
+}
+
+footer a {
+    color: #ffffff;
+}
